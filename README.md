@@ -23,4 +23,4 @@ cat /tmp/out/entry.txt
 
 ## How it was chosen
 
-18 candidate sentences were written and run through a tournament scored against the judge's brief in order (makes a stranger smile → genuine warmth → wit → originality → single sentence). Full record: `TOURNAMENT.md` in the workspace (candidate pool, elimination reasons per round, and the final head-to-heads are also in the header comment of `main.ts`).
+18 candidate sentences were written and run through a tournament scored against the judge's brief in order (makes a stranger smile → genuine warmth → wit → originality → single sentence). Candidate pool, elimination reasons per round, and the final head-to-heads are in the header comment of `main.ts`.

@@ -51,7 +51,7 @@
 //   18. (120) I don't know your name, but I hope someone tells you today what
 //              I'm telling you now: you're doing better than you think.
 //
-// Tournament (full record: ../TOURNAMENT.md):
+// Tournament (summary; the full record is kept in the workspace):
 //   Round 1 (18 -> 11): cut #2, #4, #11, #12, #14, #15, #18 on criterion 4
 //     (cliche / predictable: "your smile", "main-character energy", "doing
 //     better than you think") or plainly weak warmth/wit.
